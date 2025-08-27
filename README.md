@@ -92,4 +92,3 @@ This project presents an interactive Tableau dashboard built from UPI transactio
 
 
 
-Would you like me to help you write a GitHub version with badges, contribution guidelines, or a portfolio-style landing page? I can also help you create a matching README for your Power BI and SQL Server projects so your portfolio feels cohesive.
